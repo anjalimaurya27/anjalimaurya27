@@ -88,7 +88,7 @@ I'm currently focused on building real-world projects, strengthening my Full Sta
 
 <p align="left">
 
-<a href="https://www.linkedin.com/in/anjali-maurya-592300375/">
+<a href="https://www.linkedin.com/in/anjali-maurya-ai/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
