@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Anjali Maurya
 
-### 💻 Full Stack Web Developer | Python & Flask Developer 
+### 💻 Full Stack Web Developer | Python & Flask Developer | AI/ML Enthusiast
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=anjalimauarya27&label=Profile%20Views&color=0e75b6&style=flat" />
